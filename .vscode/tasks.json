@@ -11,6 +11,15 @@
       "problemMatcher": []
     },
     {
+      "label": "编译 Agentic RL 训练版",
+      "type": "shell",
+      "command": "${workspaceFolder}/build.sh",
+      "args": ["resume-rl"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
       "label": "编译空白模板",
       "type": "shell",
       "command": "${workspaceFolder}/build.sh",

@@ -15,7 +15,7 @@
     {"name": "Tectonic", "tools": ["tectonic"]},
     {"name": "XeLaTeX × 2", "tools": ["xelatex", "xelatex"]}
   ],
-  "latex-workshop.latex.outDir": "%DIR%/outputs",
+  "latex-workshop.latex.outDir": "%DIR%/outputs/pdf",
   "latex-workshop.latex.autoBuild.run": "onSave",
   "latex-workshop.view.pdf.viewer": "tab"
 }

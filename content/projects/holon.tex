@@ -1,0 +1,8 @@
+\projecttitle{Holon｜Protein–Text 多模态统一大模型}
+{阿里巴巴 · Qwen3 / MoT · 蛋白质理解与生成}
+\begin{itemize}
+  \item \textbf{多阶段训练：}参与蛋白预训练、多模态 CPT 与科学 SFT，支持 Protein $\leftrightarrow$ Text 双向建模、T2P / P2T 生成及序列–结构联合学习，开展模型规模、预算和数据配比实验。
+  \item \textbf{数据与优化：}构建 UniRef 序列与文本–蛋白配对数据的混合方案，开展 Token 配比、Muon 优化器及 Scaling Law 实验，完成 \metric{0.6B 至 8B} 的规模扩展；通过 Fitness 与配对数据对照分析蛋白能力保持及条件建模收益。
+  \item \textbf{指令微调：}参与 0.6B 模型六组 SFT 对照实验，蛋白质位点坐标判别准确率由 \metric{15.3\% 提升至 21.2\%（+5.9 pp）}；通用与专业混合数据使 IFEval 较纯专业数据训练提升 \metric{29.02 个百分点}。
+  \item \textbf{统一评测：}建设 ProtText-Eval，覆盖文本引导的蛋白生成、编辑和理解，从指令对齐、序列 / 结构质量及下游效果评估模型，集成多类 Baseline，形成团队评测基线。
+\end{itemize}

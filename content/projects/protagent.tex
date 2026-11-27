@@ -1,0 +1,16 @@
+% 训练版通过局部开关补充与 SFT 的百分点对照；两版共享原始指标。
+\newcommand{\ProtAgentBaseSuccess}{14.1}
+\newcommand{\ProtAgentSftSuccess}{40.2}
+\newcommand{\ProtAgentRlSuccess}{61.0}
+\newcommand{\ProtAgentRlGain}{20.8}
+\projecttitle{ProtAgent｜蛋白质工具调用与步骤级强化学习}
+{阿里巴巴 · Qwen3-8B ReAct Agent · ARR 在审}
+\begin{itemize}
+  \item \textbf{后训练流程：}基于 Qwen3-8B 构建面向五类蛋白质注释任务的 ReAct Agent，设计 Tool-Trajectory SFT + On-Policy RL 两阶段流程；SFT 学习工具选择、调用格式与答案生成，RL 通过真实工具交互优化模型的工具调用与回答行为。
+  \item \textbf{Step-Level Credit Assignment：}设计 Batched Step-Level REINFORCE，分别为中间工具调用（重复调用惩罚、工具执行校验等）与最终答案设置 reward，按交互步骤计算 reward-to-go，并用于对应响应 token 的策略梯度更新，改善多步工具调用中的信用分配。
+  \item \textbf{实验结果：}在五类任务均衡的 OOD-1000 上，成功率由 Base \metric{\ProtAgentBaseSuccess\%}、SFT \metric{\ProtAgentSftSuccess\%} 提升至 \metric{\ProtAgentRlSuccess\%}%
+    \ifdefined\ResumeTrainingFocus
+      （较 SFT 提升 \metric{\ProtAgentRlGain{} 个百分点}）%
+    \fi
+    ，超过 DeepSeek-V3.2-Thinking 671B 的 41.6\%，与 GPT-5.5 的 60.8\% 相当。
+\end{itemize}

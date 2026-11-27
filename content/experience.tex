@@ -1,12 +1,12 @@
 \cvsection{实习经历}{EXPERIENCE}
-\datedline{字节跳动｜Seed · AI Data}{\dateRange{2026.09}{至今}}
+\ResumeByteDanceHeading
 \entrydetail{GUI Agent 数据算法实习生 · 数据合成与 RL 训练环境建设}
 \begin{itemize}
   \item \textbf{专业软件训练环境构建与验证：}面向桌面 App 逆向重实现，搭建可复现的 Mock 环境，建立 Setup—GUI Rollout—Verify—Reset 验证链路，集成 Trace 回放与产物审计；通过正负例校验独立 Oracle，区分 App 缺陷、Agent 执行失败与环境异常，支撑 RL 任务准入、reward 判定及修复回归。
-  \item \textbf{GUI 训练数据质检与 Badcase 归因：}面向 CAD、Blender、SketchUp 等专业软件任务，构建题目、附件、Checklist 与执行结果的自动校验及人工复核机制，实现 SFT/RL 差异化准入与批量交付。复核 \metric{\mbox{9,641 个 Trace 事件}}，定位终态约束验收、GUI 状态感知与长程执行策略缺陷，分析无效重试及高耗时、高 Token 轨迹，为训练团队提供能力归因与定向数据补齐建议。
+  \item \textbf{GUI 训练数据质检与 Badcase 归因：}面向 CAD、Blender、SketchUp 等专业软件任务，构建题目、附件、Checklist 与执行结果的自动校验及人工复核机制，实现 SFT/RL 差异化准入与批量交付。复核 \metric{\mbox{\ResumeTraceCount{} 个 Trace 事件}}，定位终态约束验收、GUI 状态感知与长程执行策略缺陷，分析无效重试及高耗时、高 Token 轨迹，为训练团队提供能力归因与定向数据补齐建议。
   \item \textbf{真实回流环境复建与 RL 任务转化：}结合 Badcase Trace、附件与已有产物，解析运行依赖及软件前置状态，构建冻结初始条件的环境包，在干净 VM 中重放关键动作与状态迁移；通过资产与动作双重校验验证复建保真，交付可追溯的环境与执行证据，支撑真实失败样本向 RL 训练任务转化。
 \end{itemize}
 \entryspace
-\datedline{阿里巴巴｜平台技术 · AIR 计划}{\dateRange{2025.12}{2026.09}}
+\ResumeAlibabaHeading
 \entrydetail{Research Intern · AI4S 多模态大模型 / Agent}
 \entrydetail{科学任务合成、Protein–Text 多模态模型与工具调用 Agent；项目与量化结果详见第二页。}

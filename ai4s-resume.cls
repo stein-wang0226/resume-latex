@@ -133,6 +133,8 @@
 }
 \newcommand{\resumepagebreak}{%
   \ifResumeManualBreak\newpage\continuationheader\fi}
+\newcommand{\sectiondivider}{%
+  \par\vspace{2pt}{\color{Rule}\hrule height 0.35pt}\vspace{-3pt}}
 \newcounter{cvsection}
 \newcommand{\cvsection}[2]{%
   \Needspace{5\baselineskip}

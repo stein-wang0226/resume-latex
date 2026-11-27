@@ -1,0 +1,26 @@
+% Agentic RL / 模型训练岗位入口；复用原版字体、个人信息和项目事实。
+\documentclass{ai4s-resume}
+\input{config}
+\input{content/profile}
+\input{content/shared}
+\input{content-rl/profile}
+\newcommand{\ResumeTrainingFocus}{}
+% 精简任职与课程后，将留白用于提高正文可读性。
+\renewcommand{\ResumeBodySize}{10.2}
+\renewcommand{\ResumeLeading}{15.6}
+\renewcommand{\ResumeSectionGap}{13pt}
+\begin{document}
+\makeheader
+\input{content-rl/education}
+\sectiondivider
+\input{content-rl/experience}
+\cvsection{Agentic RL 与后训练}{AGENTIC RL \& POST-TRAINING}
+\input{content/projects/protagent}
+\resumepagebreak
+\cvsection{模型训练与科学任务合成}{MODEL TRAINING \& SCIENTIFIC TASK SYNTHESIS}
+\input{content/projects/holon}
+\projectspace
+\input{content-rl/autoresearch}
+\input{content/publications}
+\input{content-rl/skills}
+\end{document}

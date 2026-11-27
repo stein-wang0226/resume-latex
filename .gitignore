@@ -1,20 +1,21 @@
 # 内容和样式是版本管理对象；生成文件可按需另行保存。
 outputs/*
 !outputs/.gitkeep
-!outputs/resume.pdf
-!outputs/template.pdf
+!outputs/pdf/
+outputs/pdf/*
+!outputs/pdf/*.pdf
 !outputs/resume-preview.png
 !outputs/resume-page-1.png
 !outputs/resume-page-2.png
 !outputs/template-preview.png
 !outputs/upstream-comparison.png
 !outputs/typography-comparison.png
-!outputs/resume-songti.pdf
-!outputs/resume-kaiti.pdf
 !outputs/songti-kaiti-comparison.png
 !outputs/layout-simplification-comparison.png
-!outputs/resume-en.pdf
 !outputs/resume-en-preview.png
+!outputs/resume-rl-preview.png
+!outputs/resume-rl-page-1.png
+!outputs/resume-rl-page-2.png
 *.aux
 *.log
 *.out

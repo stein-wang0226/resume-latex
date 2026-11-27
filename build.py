@@ -11,13 +11,15 @@ import tempfile
 
 def main():
     target = sys.argv[1] if len(sys.argv) > 1 else "resume"
-    if target not in {"resume", "template", "resume-songti", "resume-kaiti", "resume-en"}:
+    if target not in {
+        "resume", "resume-rl", "template", "resume-songti", "resume-kaiti", "resume-en"
+    }:
         raise SystemExit(
-            "用法：./build.sh [resume|template|resume-songti|resume-kaiti|resume-en]"
+            "用法：./build.sh [resume|resume-rl|template|resume-songti|resume-kaiti|resume-en]"
         )
     root = Path(__file__).resolve().parent
-    output = root / "outputs"
-    output.mkdir(exist_ok=True)
+    output = root / "outputs" / "pdf"
+    output.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="ai4s-resume-build-"))
     env = os.environ.copy()
     env["TEXINPUTS"] = str(root) + "//:" + env.get("TEXINPUTS", "")
